@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Outrider Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="100%" stop-color="#131B2E" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="50%" y1="50%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded dark badge -->
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="2" />
+
+  <!-- Subtle tactical reticle -->
+  <circle cx="64" cy="64" r="46" fill="none" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1" />
+  <circle cx="64" cy="64" r="31" fill="none" stroke="#818CF8" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="3 3" />
+  <line x1="64" y1="16" x2="64" y2="112" stroke="#38BDF8" stroke-opacity="0.12" stroke-width="1" />
+  <line x1="16" y1="64" x2="112" y2="64" stroke="#38BDF8" stroke-opacity="0.12" stroke-width="1" />
+
+  <!-- Recon sweep sector -->
+  <path d="M64,64 L64,18 A46,46 0 0,1 103.8,41 Z" fill="url(#beamGrad)" />
+
+  <!-- Hexagonal scout crest -->
+  <polygon points="64,21 99,42 99,86 64,107 29,86 29,42"
+           fill="#0F172A" fill-opacity="0.90"
+           stroke="url(#accentGrad)" stroke-width="3.2" stroke-linejoin="round" />
+
+  <!-- Inner ghost chevron & forward recon arrow -->
+  <polyline points="45,74 64,46 83,74" fill="none" stroke="url(#accentGrad)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+  <polyline points="52,84 64,67 76,84" fill="none" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64" cy="40" r="3.4" fill="#10B981" />
+</svg>
